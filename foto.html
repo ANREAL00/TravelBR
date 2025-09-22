@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+* {
+    box-sizing: border-box;
+}
+
+.text-center {
+    text-align: center!important;
+    font-size: 3rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-family: 'Amatic SC', cursive;
+    color: #4B96B8;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #ffffffc5;
+}
+
+/*.column {
+    float: left;
+    width: 25%;
+    padding: 10px;
+}*/
+
+
+.column img {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.column img:hover {
+    opacity: 1;
+}
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.container {
+    position: relative;
+    display: none;
+}
+
+#imgtext {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    font-size: 20px;
+}
+
+.closebtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+  <ul class="header" >
+    <li class="header__link"><a href="index.html">Карта</a></li>
+    <li class="header__link"><a href="foto.html">Галерея</a></li>
+    <li class="header__link"><a href="contact.html">Контакты</a></li>
+  </ul>
+<div class="name px-2  indent">
+    <h1 class="text-center f-bold">Галерея достопримечательностей Брестского района</h1>
+    <h2 class="text-center f-bold">Выбирай что интересует!</h2>
+</div>
+
+<!--<div class="row">
+  <div class="column">
+    <img src="img/muchawec 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+
+  <div class="column">
+    <img src="img/cerni 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="img/domacewo 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="img/priluki 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+
+  <div class="column">
+    <img src="img/krepost 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="img/cernawcizy 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="img/wistyci 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+
+  <div class="column">
+    <img src="img/skoki 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="img/dubok 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="img/tomashowka 1.jpg" class="pic" onclick="myFunction(this);">
+  </div>
+
+</div>-->
+
+<div class="places__cards">
+  <figure class="places__card places__card-size-lg">
+      <img src="img/muchawec%201.jpg" alt="Мухавец" class="places__card-pic places__card-pic__size-lg">
+      <figcaption class="places__card-title">
+          Мухавец
+      </figcaption>
+      <a href="muchawec.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+      <img src="img/cerni%201.jpg" alt="Черни" class="places__card-pic places__card-pic__size-lg">
+      <figcaption class="places__card-title">
+          Черни
+      </figcaption>
+      <a href="cerni.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+    <img src="img/domacewo%201.jpg" alt="Домачево" class="places__card-pic places__card-pic__size-lg">
+    <figcaption class="places__card-title">
+        Домачево
+    </figcaption>
+    <a href="domacewo.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+    <img src="img/priluki%201.jpg" alt="Прилуки" class="places__card-pic places__card-pic__size-lg">
+    <figcaption class="places__card-title">
+        Прилуки
+    </figcaption>
+    <a href="priluki.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+    <img src="img/krepost%201.jpg" alt="Крепость" class="places__card-pic places__card-pic__size-lg">
+    <figcaption class="places__card-title">
+        Брестская Крепость
+    </figcaption>
+    <a href="krepost.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+    <img src="img/cernawcizy%201.jpg" alt="Чернавчицы" class="places__card-pic places__card-pic__size-lg">
+    <figcaption class="places__card-title">
+        Чернавчицы
+    </figcaption>
+    <a href="cernawcizy.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+    <img src="img/wistyci%201.jpg" alt="Вистычи" class="places__card-pic places__card-pic__size-lg">
+    <figcaption class="places__card-title">
+        Вистычи
+    </figcaption>
+    <a href="wistyci.html" class="places__card-link"></a>
+  </figure>
+  <figure class="places__card places__card-size-lg">
+    <img src="img/skoki%201.jpg" alt="Скоки" class="places__card-pic places__card-pic__size-lg">
+    <figcaption class="places__card-title">
+        Скоки
+    </figcaption>
+    <a href="skoki.html" class="places__card-link"></a>
+  </figure>
+</div>
+
+<div class="container">
+  <span onclick="this.parentElement.style.display='none'" class="closebtn">×</span>
+  <img id="expandedImg" style="width:100%">
+  <div id="imgtext"></div>
+</div>
+
+<script>
+function myFunction(imgs) {
+    var expandImg = document.getElementById("expandedImg");
+    var imgText = document.getElementById("imgtext");
+    expandImg.src = imgs.src;
+    imgText.innerHTML = imgs.alt;
+    expandImg.parentElement.style.display = "block";
+}
+</script>
+
+</body>
+</html>
